@@ -37,6 +37,7 @@ Install and manage TMS libraries, and teach AI coding agents about them.
 | [skills](https://github.com/tmssoftware/skills) | Official collection of agent skills from TMS Software |  |
 | [smartsetup](https://github.com/tmssoftware/smartsetup) | New generation tool to build projects and install packages for Delphi, C++ Builder and Lazarus/FPC, brought by TMS Software | Pascal |
 | [smartsetup-registry](https://github.com/tmssoftware/smartsetup-registry) | A registry of libraries and repositories available to be installable via Smart Setup | Pascal |
+| [tms.claude.plugins](https://github.com/tmssoftware/tms.claude.plugins) | Claude plugins for TMS Software developer products | Python |
 
 ## Tools & Applications
 
@@ -82,15 +83,15 @@ AI agents, LLM integrations and Model Context Protocol servers.
 
 | Repository | Description | Language |
 | --- | --- | --- |
-| [Database-MCP-Server](https://github.com/tmssoftware/Database-MCP-Server) | Turns any database FireDAC can reach into an MCP server for AI assistants | Pascal |
-| [LoggingMCPDemo](https://github.com/tmssoftware/LoggingMCPDemo) | Logging demo for the Streamable HTTP MCP Server integration with N8N blogpost | Pascal |
+| [tms.demos.databasemcp](https://github.com/tmssoftware/tms.demos.databasemcp) | Turns any database FireDAC can reach into an MCP server for AI assistants | Pascal |
+| [tms.demos.loggingmcp](https://github.com/tmssoftware/tms.demos.loggingmcp) | Logging demo for the Streamable HTTP MCP Server integration with N8N blogpost | Pascal |
 
 ### AI Clients & Research
 
 | Repository | Description | Language |
 | --- | --- | --- |
-| [DelphiChatGPT](https://github.com/tmssoftware/DelphiChatGPT) | Delphi ChatGPT client with TMS FNC CloudBase | Pascal |
-| [WebCoreAI](https://github.com/tmssoftware/WebCoreAI) | AI research projects TMS WEB Core | Pascal |
+| [tms.demos.chatgpt](https://github.com/tmssoftware/tms.demos.chatgpt) | Delphi ChatGPT client with TMS FNC CloudBase | Pascal |
+| [tms.demos.webcoreai](https://github.com/tmssoftware/tms.demos.webcoreai) | AI research projects TMS WEB Core | Pascal |
 
 ## TMS FNC Demos
 
@@ -190,11 +191,12 @@ Complete apps built with TMS products, often companions to a blog post.
 
 | Repository | Description | Language |
 | --- | --- | --- |
-| [fnc_database_report_generator](https://github.com/tmssoftware/fnc_database_report_generator) | FireMonkey sample that turns a FireDAC query into a TMS FNC Data Grid report, exportable to HTML, JSON, PDF, CSV and XLS | Pascal |
-| [Halloween-Contest](https://github.com/tmssoftware/Halloween-Contest) | Projects from the TMS Halloween programming contest | Pascal |
-| [ShoppingListDemo](https://github.com/tmssoftware/ShoppingListDemo) | Shopping List Demo for FNC UI Pack & FNC Cloud Pack using StellarDS.io | Pascal |
-| [TMS-City-Guide](https://github.com/tmssoftware/TMS-City-Guide) | FireMonkey app that generates AI city walking tours with TMS FNC UI Pack, FNC Maps and TMS AI Studio | Pascal |
-| [TMSFNCMapsAlbum](https://github.com/tmssoftware/TMSFNCMapsAlbum) | Free demo application visualizing pictures at their locationis and GPX routes on a map | Pascal |
+| [tms.demos.aimaildesk](https://github.com/tmssoftware/tms.demos.aimaildesk) | TMS AI Mail Desk: Delphi FMX demo of AI mail triage with TMS AI Studio (MCP server + client), FNC Cloud Pack and FNC UI Pack | Pascal |
+| [tms.demos.cityguide](https://github.com/tmssoftware/tms.demos.cityguide) | FireMonkey app that generates AI city walking tours with TMS FNC UI Pack, FNC Maps and TMS AI Studio | Pascal |
+| [tms.demos.databasereport](https://github.com/tmssoftware/tms.demos.databasereport) | FireMonkey sample that turns a FireDAC query into a TMS FNC Data Grid report, exportable to HTML, JSON, PDF, CSV and XLS | Pascal |
+| [tms.demos.halloweencontest](https://github.com/tmssoftware/tms.demos.halloweencontest) | Projects from the TMS Halloween programming contest | Pascal |
+| [tms.demos.mapsalbum](https://github.com/tmssoftware/tms.demos.mapsalbum) | Free demo application visualizing pictures at their locationis and GPX routes on a map | Pascal |
+| [tms.demos.shoppinglist](https://github.com/tmssoftware/tms.demos.shoppinglist) | Shopping List Demo for FNC UI Pack & FNC Cloud Pack using StellarDS.io | Pascal |
 
 ## Forks
 
